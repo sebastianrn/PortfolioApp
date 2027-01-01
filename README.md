@@ -16,6 +16,7 @@ A modern Android application designed to track the value and performance of phys
 Privacy is a core feature of this app.
 * **Local Storage:** Your financial data never leaves your device unless you manually export a backup.
 * **Transparency:** You can find the full **Privacy Policy** at: https://sebastianrn.github.io/PortfolioApp/privacy-policy
+* The source of truth for the app is the private Origin repository; this GitHub repo is kept only to serve the privacy policy via GitHub Pages.
 
 ## 🛠️ Tech Stack
 
